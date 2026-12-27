@@ -2,6 +2,7 @@
   "app": "Kak Downloader PRO",
   "version": "3.1.0",
   "download_url": "https://github.com/nscomputer23/kak-downloader-releases/releases/latest",
-  "release_notes": "Flagship Glass UI v3.1.0, 2 themes (Dark/Light), 5 Free Khmer Drama Sites, and built-in Deno JS, aria2c Turbo 32x & FFmpeg.",
+  "sha256": "5944731adfd26ba9446b8406f9c8f6c0c6cbef878ffc245b8ffc9fcc842b7611",
+  "release_notes": "Flagship Glass UI v3.1.0, 2 themes (Dark/Light), 5 Free Khmer Drama Sites, unified Fix & Update Center, 1-Click GitHub Auto-Update, and built-in Deno JS, aria2c Turbo 32x & FFmpeg.",
   "published_at": "2026-12-27"
 }
